@@ -21,9 +21,7 @@ Select any text in the Hermes desktop app → a floating「译」(Translate) but
 
 在已安装 Hermes 桌面端的机器上打开本 README 所在页面，点击：
 
-<a href="hermes://plugin/install?repo=GITHUB_OWNER/select-translate&enable=1">Install in Hermes</a>
-
-> 把 `GITHUB_OWNER` 换成实际的仓库所有者用户名。
+<a href="hermes://plugin/install?repo=ylym235/select-translate&enable=1">Install in Hermes</a>
 
 **方式二：手动安装**
 
