@@ -1,0 +1,7 @@
+{
+  "name": "select-translate",
+  "label": "划译 SelectTranslate",
+  "description": "选中即译：本机大模型翻译 + 免费接口兜底",
+  "version": "2.0.0",
+  "api": "plugin_api.py"
+}
